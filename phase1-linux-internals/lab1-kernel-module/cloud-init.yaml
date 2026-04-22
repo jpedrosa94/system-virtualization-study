@@ -1,0 +1,4 @@
+#cloud-config
+packages:
+- build-essential
+- linux-headers-generic
